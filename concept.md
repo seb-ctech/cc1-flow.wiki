@@ -11,6 +11,9 @@ One solution to this problem has already been developed in the form of the very 
 
 Yet another solution to this problem are play-by-post RPGs. These started as forum-driven RPG-Sessions that span long time periods. However they lack in structure and feel more like collaborative storytelling then a real game. One such example is [Storium](https://storium.com/games).
 
-This is where Flow comes in. It tries to solve many previously mentioned problems. With a few well connected rules it uses events as its basic components to represent almost every element needed for a session. It's focus is on gm-less, intuitive and spontaneous story-driven gameplay. It leans more towards real story structure and makes use of concepts such as plots, acts, scenes and climax to produce an intricated and coherent story, that keeps up the thrill.
-It is web-hosted eliminating player restraint and makes use of posts to create and connect events. 
+This is where Flow comes in. It tries to solve many previously mentioned problems. With a few well connected rules it uses events as its basic components to represent almost every element needed for a session. It presents the players with a minimalistic system that is quick to pick-up but gives the storytelling enough structure to be considered a real game. It's focus is on gm-less, intuitive and spontaneous story-driven gameplay. It leans more towards real story structure and makes use of concepts such as plots, acts, scenes and climax to produce an intricated and coherent story, that keeps up the thrill, instead of numbers, statistics and dice. It is web-hosted eliminating player restraint and makes use of posts to create and connect events. 
+
+[To the Flow System](rules.md)
+
+
 
