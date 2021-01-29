@@ -13,7 +13,7 @@ Yet another solution to this problem are play-by-post RPGs. These started as for
 
 This is where Flow comes in. It tries to solve many previously mentioned problems. With a few well connected rules it uses events as its basic components to represent almost every element needed for a session. It presents the players with a minimalistic system that is quick to pick-up but gives the storytelling enough structure to be considered a real game. It's focus is on gm-less, intuitive and spontaneous story-driven gameplay. It leans more towards real story structure and makes use of concepts such as plots, acts, scenes and climax instead of numbers, statistics and dice to produce an intricated and coherent story, that keeps up the thrill. It is web-hosted eliminating player restraint and makes use of posts to create and connect events. 
 
-[To the Flow System](rules.md)
+[To the Flow System](./rules.md)
 
 
 

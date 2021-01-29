@@ -65,6 +65,3 @@ The gameplay is divided by each character's plot. Each turn player has an active
 A player turn ends when he completes his active and reactive stage.
 
 Each player starts with a climax level of 0 and 2 Flow units. 
-
-This repository contains the source code to implement the system as a web-app.
-Beginning with [this scope](scope.md)
