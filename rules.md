@@ -59,7 +59,7 @@ To end a character's story a player needs to reach Climax level 3, and create a 
 
 ## Game Play and Turn-System
 
-The gameplay is played out in turns, one player after another. Each turn player has an active and reactive stage. In his active stage a player can decide to create an event or give up the control. When giving up control, the other players can make offer proposals to the player. The player can decide which offer to accept. That player can then create an event with the related effect. The reactive round is the opposite. If the player decided to give up the control in the active round, he takes control in the reactive round. If he had control in the active round he gives up control. When a shift is played in the reactive round it ends the active scene. When a shift is played in the active round it simply introduces an impactful event that shifts the focus of the scene.
+The gameplay is played out in turns, one player after another. Each turn a player has an active and reactive stage. In his active stage a player can decide to create an event or give up control. When giving up control, the other players can make offer proposals to the player. The player can decide which offer to accept. That player can then create an event with the related effect. The reactive round is the opposite. If the player decided to give up the control in the active round, he takes control in the reactive round. If he had control in the active round he gives up control. When a shift is played in the reactive round it ends the active scene. When a shift is played in the active round it simply introduces an impactful event that shifts the focus of the scene.
 A player turn ends when he completes his active and reactive stage.
 
 ---
